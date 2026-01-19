@@ -1,4 +1,4 @@
-from pytube import YouTube
+from pytubefix import YouTube
 
 try:
     # Ask the user to input the YouTube URL
@@ -13,7 +13,7 @@ try:
     yd = yt.streams.get_highest_resolution()
     
     # Download the video to the current directory
-    yd.download()
+    yd.download("/Users/dario/Videos")
     
     print("Download complete.")
 except Exception as e:
